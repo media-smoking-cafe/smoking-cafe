@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: #151515;
+    font-family: "Noto Sans JP", sans-serif;
+    overflow-x: clip;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}

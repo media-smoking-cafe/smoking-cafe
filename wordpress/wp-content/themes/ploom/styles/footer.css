@@ -1,0 +1,32 @@
+footer{
+    width: min(100%, 402px);
+    margin: 0 auto;
+    padding: 8px 24px 24px;
+    background: #1B1207;
+    box-sizing: border-box;
+    color: white;
+    text-align: center;
+    z-index: 5;
+}
+
+footer p {
+    padding-top: 8px;
+    border-top: 1px solid #4E483F;
+}
+
+body.home footer {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    p{
+        border: none;
+    }
+}
+
+
+@media (max-width: 480px) {
+    footer {
+        padding-inline: 16px;
+        z-index: 5;
+    }
+}

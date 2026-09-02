@@ -1,0 +1,146 @@
+main{
+    font-family: "Zen Old Mincho", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.head {
+    background: #1B1207;
+    text-align: center;
+    padding: 32px 0;
+    .title {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 8px;
+        img {
+            width: 67px;
+            height: 67px;
+        }
+        h1 {
+            color: #BAA285;
+            font-size: 48px;
+            border-bottom: 1px dashed #BAA285;
+            margin-left: 20px;
+        }
+    }
+    h2 {
+        color: #fff;
+        font-size: 32px;
+    }
+    p {
+        color: #fff;
+        font-size: 24px;
+        text-align: center;
+    }
+}
+
+.text {
+    p {
+        text-align: center;
+        &:first-of-type {
+            margin-top: 32px;
+            color: #333;
+            font-size: 24px;
+        }
+
+        &:nth-of-type(2){
+            color: #BAA285;
+            margin: 16px 0;
+            font-size: 32px;
+        }
+    }
+    .button {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 32px;
+            width: 580px;
+            height: 67px;
+            background: #1B1207;
+            border-radius: 30px;
+            text-decoration: none;
+            &:last-child {
+                color: #1B1207;
+                background: #fff;
+                border: 1px solid #1B1207;
+                margin-top: 16px;
+            }
+        }
+    }
+}
+
+.button-single {
+    margin-top: 24px;
+}
+
+#return-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 32px;
+    width: 580px;
+    height: 67px;
+    background: #1B1207;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 80px;
+    cursor: pointer;
+}
+
+.button-back.is-active {
+    color: #fff !important;
+    background: #BAA285 !important;
+    border-color: #BAA285 !important;
+}
+
+@media (max-width: 768px) {
+    .head {
+        padding: 24px 16px;
+    }
+
+    .head .title {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .head .title h1 {
+        font-size: 28px;
+        margin-left: 0;
+    }
+
+    .head h2 {
+        font-size: 24px;
+    }
+
+    .head p {
+        font-size: 16px;
+    }
+
+    .text p:first-of-type {
+        font-size: 16px;
+    }
+
+    .text p:nth-of-type(2) {
+        font-size: 24px;
+    }
+
+    .text .button a {
+        width: 100%;
+        max-width: 320px;
+        font-size: 24px;
+        height: 56px;
+    }
+    footer{
+        font-size: 12px;
+    }
+}
